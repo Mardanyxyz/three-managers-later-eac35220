@@ -1,0 +1,10 @@
+Build a small program for the make.fun bounty "The Funniest One-Line Excuse for Falling Asleep in a Meeting".
+The program writes one funny line of at most 160 characters to entry.txt in the output directory.
+The line is the excuse someone gives the moment they wake up after dozing off in a meeting at work.
+Keep it clean, everyday humor that a real caught worker could blurt out loud.
+The joke needs a sharp twist, misdirection, or absurd detail about waking up in the meeting.
+It must feel fresh, not a tired office cliche, and avoid themes already used by visible entries.
+Avoid nodding, dreaming, slide numbers, buffering, resting-my-eyes, and power-saving-mode jokes.
+Prefer one concrete specific detail, with the twist landing in the final clause.
+Keep the setup short so nothing dulls the punchline, and stay well under the character gate.
+Write the entry in plain standard-library Python with no network access and no dependencies.
